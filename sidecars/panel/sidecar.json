@@ -1,0 +1,20 @@
+{
+  "command": "node",
+  "args": [
+    "main.mjs"
+  ],
+  "restart_policy": "always",
+  "display_name": "归档对话",
+  "description": "在 Antigravity 侧边面板中管理已归档对话：按时间或项目分组、取消归档、移入可恢复回收站并二次确认永久清理。",
+  "has_web_ui": true,
+  "ui_config": {
+    "display_name": "归档对话",
+    "views": [
+      {
+        "title": "归档对话",
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE"
+      }
+    ]
+  }
+}

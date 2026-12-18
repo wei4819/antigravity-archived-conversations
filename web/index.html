@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="frame-src 'none'; child-src 'none'; object-src 'none'">
+  <title>归档对话 | Antigravity</title>
+  <script src="/preload.js"></script>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <div id="app-root">
+    <div class="aac-page">
+      <div class="aac-content">
+        <header class="aac-heading">
+          <div>
+            <h1>归档对话</h1>
+            <p class="aac-subtitle">正在初始化界面并连接 Antigravity 原生 ConversationService…</p>
+          </div>
+        </header>
+        <main>
+          <div class="aac-stateCard" role="status">
+            <span class="aac-loadingRow">
+              <span class="aac-spinner" aria-hidden="true"></span>
+              <span>正在加载对话列表…</span>
+            </span>
+          </div>
+        </main>
+      </div>
+    </div>
+  </div>
+  <div id="calendar-popover" class="aac-calPopover" popover="auto" aria-label="按时间筛选"></div>
+  <dialog id="confirm-dialog" class="aac-dialog" closedby="any"></dialog>
+  <script src="/grouping.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

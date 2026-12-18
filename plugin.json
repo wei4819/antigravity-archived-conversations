@@ -1,0 +1,15 @@
+{
+  "name": "archived-conversations",
+  "displayName": "归档对话管理 (Archived Conversations)",
+  "version": "0.1.0",
+  "description": "Manage unarchived, archived, and trashed Antigravity conversations inside Antigravity's native UI sidecar pane via the native product.v1.ConversationService API: group by project or exact day, filter with a compact calendar picker, batch archive/unarchive, stage in recoverable Trash, and permanently delete after confirmation.",
+  "author": "wei4819",
+  "homepage": "https://github.com/wei4819/antigravity-archived-conversations",
+  "repository": "https://github.com/wei4819/antigravity-archived-conversations.git",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开归档对话侧边管理面板",
+    "列出我所有未归档和已归档的对话，并按项目分组展示",
+    "查看回收站里有哪些对话，帮我还原其中一条"
+  ]
+}

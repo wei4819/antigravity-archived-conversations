@@ -1,0 +1,20 @@
+{
+  "name": "antigravity-archived-conversations",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Manage unarchived, archived, and trashed Antigravity conversations inside Antigravity's native UI Sidecar pane via product.v1.ConversationService (zero external dependencies).",
+  "type": "module",
+  "homepage": "https://github.com/wei4819/antigravity-archived-conversations",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wei4819/antigravity-archived-conversations.git"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "verify": "node scripts/verify.mjs && node --check bin/cli.mjs && node --check lib/conversation-client.mjs && node --check lib/manager.mjs && node --check lib/grouping.mjs && node --check sidecars/panel/routes.mjs && node --check sidecars/panel/main.mjs && node --check web/app.js && npm test"
+  },
+  "license": "MIT"
+}
