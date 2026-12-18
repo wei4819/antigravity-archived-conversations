@@ -1,6 +1,6 @@
 # 归档对话管理（Antigravity 原生 UI Sidecar 插件）
 
-参考 `dsh-archived-conversations` 构建的 Antigravity 零依赖原生插件（`archived-conversations`）。采用 Antigravity 官方 **UI Sidecar（`sidecar.json` + `sidecar_sdk` + `SIDECAR_UI_ENTRYPOINT_AUX_PANE`）** 架构：
+Antigravity 零依赖原生归档对话管理插件（`archived-conversations`），采用 Antigravity 官方 **UI Sidecar（`sidecar.json` + `sidecar_sdk` + `SIDECAR_UI_ENTRYPOINT_AUX_PANE`）** 架构：
 
 - **纯 Antigravity 内嵌图形界面**：入口直接出现在 Antigravity 对话面板的 **`+` 菜单 → 归档对话** 以及对话内一键胶囊 `[归档对话](sidecar://archived-conversations/panel/)`，仅在 Antigravity 桌面端侧边栏内渲染，不启动外部浏览器。
 - **100% 原生接口**：Sidecar 由 Antigravity 宿主自动拉起并注入 `ANTIGRAVITY_LS_ADDRESS` 与 `ANTIGRAVITY_CSRF_TOKEN`，全部列表、取消归档与永久清理均调用官方 **`product.v1.ConversationService`**，绝不读写任何私有数据库或 `.pb` 内部文件。
